@@ -3,6 +3,8 @@
 [![Foundry VTT](https://img.shields.io/badge/Foundry%20VTT-V14-orange.svg)](https://foundryvtt.com)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Latest Release](https://img.shields.io/github/v/release/nschoenwald/niks-effects-panel?color=purple)](https://github.com/nschoenwald/niks-effects-panel/releases/latest)
+[![Latest Downloads](https://img.shields.io/github/downloads/nschoenwald/niks-effects-panel/latest/module.zip?label=latest%20downloads)](https://github.com/nschoenwald/niks-effects-panel/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/nschoenwald/niks-effects-panel/module.zip?label=total%20downloads)](https://github.com/nschoenwald/niks-effects-panel/releases)
 
 A floating panel next to the sidebar that shows the active effects of the selected token in **Foundry VTT v14**. Check, inspect, disable or remove effects without opening the character sheet.
 
