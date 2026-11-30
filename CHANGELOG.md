@@ -2,6 +2,10 @@
 
 All notable changes to **Nik's Effects Panel (`niks-effects-panel`)** are documented in this file.
 
+## [14.10.1] - 2026-11-30
+### Changed
+- **French translation**: The last 3 strings were reviewed by Kameleau, including the updated Show Disabled and Expired Effects setting. Thank you!
+
 ## [14.10.0] - 2026-11-28
 ### Added
 - **German translation**: The module is now available in German.
