@@ -2,6 +2,10 @@
 
 All notable changes to **Nik's Effects Panel (`niks-effects-panel`)** are documented in this file.
 
+## [14.10.2] - 2026-11-30
+### Changed
+- **Foundry 14.371**: Verified with Foundry 14.371. Nothing else changes.
+
 ## [14.10.1] - 2026-11-30
 ### Changed
 - **French translation**: The last 3 strings were reviewed by Kameleau, including the updated Show Disabled and Expired Effects setting. Thank you!
