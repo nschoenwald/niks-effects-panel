@@ -44,6 +44,8 @@
         "Expired": "Expiré",
         "Unlimited": "Illimité",
         "UnknownEffect": "Effet inconnu",
+        "EffectActions": "Modifier l'effet",
+        "EffectActionsContent": "Que doit-il arriver à {effect} ?",
         "Delete": "Supprimer",
         "Enable": "Activer",
         "Disable": "Désactiver",

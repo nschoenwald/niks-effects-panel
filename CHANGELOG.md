@@ -2,6 +2,10 @@
 
 All notable changes to **Nik's Effects Panel (`niks-effects-panel`)** are documented in this file.
 
+## [14.10.3] - 2026-12-06
+### Changed
+- **French translation**: The last 2 strings were reviewed by Kameleau. Thank you!
+
 ## [14.10.2] - 2026-11-30
 ### Changed
 - **Foundry 14.371**: Verified with Foundry 14.371. Nothing else changes.
