@@ -38,9 +38,13 @@
             data-tooltip-direction="LEFT"
             style="height: {{iconSize}}px; width: {{iconSize}}px;"
         >
-            <div class="icon"
-                 style="background-color: {{effect.tint}}; background-image: url('{{effect.img}}'); mask-image: url('{{effect.img}}'); -webkit-mask-image: url('{{effect.img}}'); height: {{iconSize}}px; width: {{iconSize}}px;">
-            </div>
+            <img class="icon" src="{{effect.img}}" alt="" draggable="false"
+                 style="height: {{iconSize}}px; width: {{iconSize}}px;">
+            {{#if effect.tint}}
+                <div class="icon-tint"
+                     style="background-color: {{effect.tint}}; mask-image: url('{{effect.maskUrl}}'); -webkit-mask-image: url('{{effect.maskUrl}}');">
+                </div>
+            {{/if}}
             {{#if showDurationOverlays}}
                 {{#if effect.expired}}
                     <i class="expired badge fas fa-clock" style="font-size: {{badgeSize}}px;"></i>

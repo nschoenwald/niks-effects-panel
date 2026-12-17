@@ -189,8 +189,10 @@ export class EffectsPanelAppV2 extends HandlebarsApplicationMixin(ApplicationV2)
         return {
             id: effect.id,
             name: this.#getEffectName(effect),
-            img: cssUrlPath(effect.img),
-            tint: effect.tint?.css ?? "",
+            img: effect.img ?? "",
+            // Only a real tint gets the overlay: V14 gives every effect a white tint, which changes nothing
+            tint: this.#tintColor(effect),
+            maskUrl: cssUrlPath(effect.img),
             isTemporary: effect.isTemporary,
             disabled: effect.disabled,
             expired: effect.duration?.expired === true,
@@ -202,6 +204,17 @@ export class EffectsPanelAppV2 extends HandlebarsApplicationMixin(ApplicationV2)
             // Not shown, but an edited description must still change the signature, see #refreshIfChanged
             stamp: `${effect._stats?.modifiedTime ?? ""}:${parentItem?._stats?.modifiedTime ?? ""}`,
         };
+    }
+
+    /**
+     * The effect's tint as a CSS color, or "" when it has none (white, which multiplies to no change).
+     * @param {ActiveEffect} effect
+     * @returns {string}
+     */
+    #tintColor(effect) {
+        const tint = effect.tint;
+        if (!tint?.valid || (Number(tint) === 0xFFFFFF)) return "";
+        return tint.css;
     }
 
     /**

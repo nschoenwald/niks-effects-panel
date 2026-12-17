@@ -188,21 +188,30 @@
     border-radius: 50%;
 }
 
+/* A plain image, so the picture shows even when a mask image isn't painted (it then showed as an empty icon) */
 #effects-panel-content .effects-panel-container .effect-item .effect-icon-container .icon {
     height: inherit;
     width: inherit;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-    background-blend-mode: multiply;
+    object-fit: contain;
+    border: none;
+    border-radius: inherit;
+    align-self: center;
+    pointer-events: none;
+}
+
+/* The tint multiplies the image's own pixels only; without the mask it would color the transparent parts */
+#effects-panel-content .effects-panel-container .effect-item .effect-icon-container .icon-tint {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    mix-blend-mode: multiply;
     mask-repeat: no-repeat;
     mask-position: center;
     mask-size: contain;
     -webkit-mask-repeat: no-repeat;
     -webkit-mask-position: center;
     -webkit-mask-size: contain;
-    border-radius: inherit;
-    align-self: center;
+    pointer-events: none;
 }
 
 #effects-panel-content .effects-panel-container .effect-item .effect-icon-container .badge {

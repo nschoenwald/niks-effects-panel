@@ -62,7 +62,7 @@ In Foundry, go to **Add-on Modules → Install Module** and paste this manifest 
 https://github.com/nschoenwald/niks-effects-panel/releases/latest/download/module.json
 ```
 
-Requires **Foundry VTT v14**. The last version for v13 is [14.3.0](https://github.com/nschoenwald/niks-effects-panel/releases/tag/14.3.0).
+Requires **Foundry VTT 14.371** or newer. The last version for v13 is [14.3.0](https://github.com/nschoenwald/niks-effects-panel/releases/tag/14.3.0).
 
 ---
 

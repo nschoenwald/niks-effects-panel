@@ -2,6 +2,13 @@
 
 All notable changes to **Nik's Effects Panel (`niks-effects-panel`)** are documented in this file.
 
+## [14.10.4] - 2026-12-17
+### Fixed
+- **Effect icons**: An effect's icon no longer shows up empty (just the border and the clock badge) until the token is selected again.
+
+### Changed
+- **Foundry 14.371**: Needs Foundry 14.371 or newer.
+
 ## [14.10.3] - 2026-12-06
 ### Changed
 - **French translation**: The last 2 strings were reviewed by Kameleau. Thank you!
