@@ -23,6 +23,7 @@ A floating panel next to the sidebar that shows the active effects of the select
   - Conditions and concentration are never disabled. They are deleted instead, and the dialog only offers to delete them.
 - **Temporary and passive effects**: Temporary effects have square icons, passive effects round ones. A line between them keeps the two groups apart.
 - **Disabled and expired effects**: Shown greyed out with a striped overlay at the bottom of the panel. Expired effects also get an orange clock and an **Expired** tag in their details. Both can be hidden in the settings.
+- **Conditions a creature is immune to** (D&D 5e): The system keeps such a condition on the creature but switches it off. The panel shows it with the disabled effects, with a blue shield and a **Suppressed: Immune** tag, also when disabled effects are hidden.
 - **Duration badges**: A small clock or infinity sign on each icon shows at a glance whether an effect runs out.
 - **Stays next to the sidebar**: The panel follows the sidebar when it opens or closes, the camera dock and the UI scale. Drag it up or down to move it. Each player's position is remembered. If there are more effects than fit on the screen, the panel continues in another column to the left.
 - **Keyboard**: Reach effect icons with <kbd>Tab</kbd> and press <kbd>Enter</kbd> or <kbd>Space</kbd> to open their details.

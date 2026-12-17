@@ -2,6 +2,10 @@
 
 All notable changes to **Nik's Effects Panel (`niks-effects-panel`)** are documented in this file.
 
+## [14.11.0] - 2026-12-18
+### Added
+- **Immune conditions** (D&D 5e): A condition applied to a creature that is immune to it no longer disappears from the panel. It is shown greyed out with a blue shield and a **Suppressed: Immune** tag, so you can see it was applied but has no effect.
+
 ## [14.10.4] - 2026-12-17
 ### Fixed
 - **Effect icons**: An effect's icon no longer shows up empty (just the border and the clock badge) until the token is selected again.

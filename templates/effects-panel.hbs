@@ -23,6 +23,9 @@
                     {{#if effect.expired}}
                         <div class="panel-tag panel-tag_tertiary">{{localize "EffectsPanel.Expired"}}</div>
                     {{/if}}
+                    {{#if effect.immune}}
+                        <div class="panel-tag panel-tag_tertiary">{{localize "EffectsPanel.SuppressedImmune"}}</div>
+                    {{/if}}
                     {{#if effect.hasParentDescription}}
                         <div class="panel-tag panel-tag_alt">{{localize "EffectsPanel.FromParentItem"}}</div>
                     {{/if}}
@@ -30,11 +33,11 @@
             {{/if}}
         </div>
         <div
-            class="effect-icon-container {{type}} {{#if inactive}}effect-disabled{{/if}}"
+            class="effect-icon-container {{type}} {{#if inactive}}effect-disabled{{/if}} {{#if effect.immune}}effect-immune{{/if}}"
             role="button"
             tabindex="0"
             aria-label="{{effect.name}}"
-            data-tooltip-text="{{effect.name}}"
+            data-tooltip-text="{{#if effect.immune}}{{localize "EffectsPanel.ImmuneTooltip" name=effect.name}}{{else}}{{effect.name}}{{/if}}"
             data-tooltip-direction="LEFT"
             style="height: {{iconSize}}px; width: {{iconSize}}px;"
         >
@@ -44,6 +47,9 @@
                 <div class="icon-tint"
                      style="background-color: {{effect.tint}}; mask-image: url('{{effect.maskUrl}}'); -webkit-mask-image: url('{{effect.maskUrl}}');">
                 </div>
+            {{/if}}
+            {{#if effect.immune}}
+                <i class="immune-badge fa-solid fa-shield-halved" style="font-size: {{badgeSize}}px;" inert></i>
             {{/if}}
             {{#if showDurationOverlays}}
                 {{#if effect.expired}}

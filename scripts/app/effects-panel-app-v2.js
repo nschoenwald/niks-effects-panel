@@ -143,11 +143,14 @@ export class EffectsPanelAppV2 extends HandlebarsApplicationMixin(ApplicationV2)
 
         for (const effect of effects) {
             const expired = effect.duration?.expired === true;
-            // V14 also counts expired effects as suppressed, but those stay visible with the expired clock
-            if (effect.isSuppressed && !expired) continue;
-            // Expired effects no longer apply, so they are treated like disabled ones: same setting, same group
-            const inactive = effect.disabled || expired;
-            if (inactive && !showDisabledEffects) continue;
+            const immune = !expired && this.#isSuppressedByImmunity(effect, actor);
+            // V14 also counts expired effects as suppressed, but those stay visible with the expired clock. Conditions
+            // the creature is immune to stay visible too, marked with a shield
+            if (effect.isSuppressed && !expired && !immune) continue;
+            // Expired effects and immune conditions no longer apply, so they are grouped with the disabled ones. Immune
+            // conditions are always shown: otherwise nothing tells that the condition was applied but has no effect
+            const inactive = effect.disabled || expired || immune;
+            if (inactive && !showDisabledEffects && !immune) continue;
             if (!effect.isTemporary && !isPassiveShown(effect)) continue;
 
             const view = this.#toViewData(effect);
@@ -196,6 +199,7 @@ export class EffectsPanelAppV2 extends HandlebarsApplicationMixin(ApplicationV2)
             isTemporary: effect.isTemporary,
             disabled: effect.disabled,
             expired: effect.duration?.expired === true,
+            immune: this.#isSuppressedByImmunity(effect, this.#actor),
             overlay: !!foundry.utils.getProperty(effect, "flags.core.overlay"),
             timeLabel: this.#determineTimeLabel(effect),
             hasDescription: hasContent(effect.description),
@@ -204,6 +208,20 @@ export class EffectsPanelAppV2 extends HandlebarsApplicationMixin(ApplicationV2)
             // Not shown, but an edited description must still change the signature, see #refreshIfChanged
             stamp: `${effect._stats?.modifiedTime ?? ""}:${parentItem?._stats?.modifiedTime ?? ""}`,
         };
+    }
+
+    /**
+     * Whether an effect is suppressed because the creature is immune to its condition. D&D 5e (`system.traits.ci`)
+     * keeps such a condition on the actor but suppresses it. Other systems have no condition immunities, so this is
+     * always false there.
+     * @param {ActiveEffect} effect
+     * @param {Actor} [actor]
+     * @returns {boolean}
+     */
+    #isSuppressedByImmunity(effect, actor) {
+        if (!effect.isSuppressed || (effect.duration?.expired === true) || !effect.statuses?.size) return false;
+        const immunities = actor?.system?.traits?.ci?.value;
+        return (immunities instanceof Set) && [...effect.statuses].some((status) => immunities.has(status));
     }
 
     /**

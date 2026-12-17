@@ -25,6 +25,7 @@
     --effects-panel-badge-shadow: black;
     --effects-panel-badge-unlimited: lightblue;
     --effects-panel-badge-expired: orange;
+    --effects-panel-badge-immune: #7fd3ff;
 }
 
 #effects-panel.dragging,
@@ -229,4 +230,26 @@
 
 #effects-panel-content .effects-panel-container .effect-item .effect-icon-container .badge.expired {
     color: var(--effects-panel-badge-expired);
+}
+
+/* A condition the creature is immune to (D&D 5e): kept on the actor, but suppressed */
+/* Greyed like a disabled effect, but only the picture, so the shield keeps its color */
+#effects-panel-content .effects-panel-container .effect-item .effect-icon-container.effect-disabled.effect-immune {
+    filter: none;
+    opacity: 1;
+}
+
+#effects-panel-content .effects-panel-container .effect-item .effect-icon-container.effect-immune .icon {
+    filter: grayscale(0.7) contrast(0.95);
+    opacity: 0.75;
+}
+
+#effects-panel-content .effects-panel-container .effect-item .effect-icon-container .immune-badge {
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    color: var(--effects-panel-badge-immune);
+    text-shadow: 0px 0px 2px var(--effects-panel-badge-shadow);
+    pointer-events: none;
+    z-index: 1;
 }

@@ -52,6 +52,8 @@
         "Overlay": "Overlay",
         "Disabled": "Disabled",
         "Expired": "Expired",
+        "SuppressedImmune": "Suppressed: Immune",
+        "ImmuneTooltip": "{name} (immune, no effect)",
 
         "Unlimited": "Unlimited",
         "UnknownEffect": "Unknown Effect",
