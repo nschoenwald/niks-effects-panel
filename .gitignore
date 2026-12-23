@@ -1,7 +1,8 @@
 /node_modules
 package-lock.json
-package.json
-eslint.config.js
+
+# Notes for Claude Code
+/CLAUDE.md
 
 # AI translations without human review: kept locally, never shipped
 /lang-unreviewed/

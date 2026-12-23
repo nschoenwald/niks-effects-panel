@@ -1,6 +1,6 @@
 {{!-- Helper partial for effect items --}}
 {{#*inline "effect-item"}}
-    <div class="effect-item" data-effect-id="{{effect.id}}" style="height: {{itemSize}}px;">
+    <div class="effect-item" data-effect-uuid="{{effect.uuid}}" style="height: {{itemSize}}px;">
         <div class="effect-info">
             <h1 class="effect-name">{{effect.name}}</h1>
             {{#if canViewEffectDetails}}
@@ -32,7 +32,9 @@
                 </div>
             {{/if}}
         </div>
+        {{!-- The id lets Foundry restore the keyboard focus after a render --}}
         <div
+            id="effects-panel-icon-{{effect.uuid}}"
             class="effect-icon-container {{type}} {{#if inactive}}effect-disabled{{/if}} {{#if effect.immune}}effect-immune{{/if}}"
             role="button"
             tabindex="0"

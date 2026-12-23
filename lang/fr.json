@@ -34,7 +34,6 @@
         "SettingViewDetailsPermission": "Permission de voir les détails",
         "SettingViewDetailsPermissionHint": "Définit le niveau de permission minimal pour voir les détails des effets dans le panneau, comme la durée et la description. Avec Aucun, aucun détail n'est jamais affiché.",
         "ItemEffectProtected": "Cet effet provient d'un objet et ne peut pas être supprimé. Il a été désactivé à la place.",
-        "StatusEffectProtected": "Les états et la concentration ne peuvent pas être désactivés. L'effet a été supprimé à la place.",
         "FromParent": "Provient de {parent}",
         "FromParentItem": "Provient de l'objet parent",
         "Temporary": "Temporaire",

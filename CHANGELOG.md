@@ -2,6 +2,24 @@
 
 All notable changes to **Nik's Effects Panel (`niks-effects-panel`)** are documented in this file.
 
+## [14.12.0] - 2026-12-23
+### Added
+- **Safer deleting**: Double-clicking a condition or concentration no longer deletes it right away. The panel now asks first, and <kbd>Enter</kbd> cancels. <kbd>Shift</kbd> + right-click still deletes without asking.
+- **Keyboard**: New key assignment **Focus Effects Panel** in Foundry's Configure Controls (no key by default). It jumps to the first effect; <kbd>Tab</kbd>, <kbd>Enter</kbd>, <kbd>Space</kbd> and <kbd>Escape</kbd> then work inside the panel.
+
+### Fixed
+- **Two of the same item**: With two copies of an item, or items such as two different Belts of Giant Strength, clicking one effect could show or disable the effect of the other item.
+- **Unidentified items** (D&D 5e): Players no longer see the effects or the real description of items that aren't identified yet.
+- **Pausing the game**: Pressing <kbd>Space</kbd> after clicking an effect no longer opens or closes its details, and opening details with <kbd>Space</kbd> no longer pauses the game.
+- **Durations in combat**: Players now see the current number of turns left after every turn, and after combatants join or leave. Before, it could stay at an old value.
+- **Double-click**: The details no longer flash open during a double-click.
+- **Moving the panel**: The panel no longer jumps back while you drag it if an effect changes at that moment.
+- **Descriptions**: Dice rolls in effect descriptions that use the character's values now work.
+- **Permissions**: Users who may not see effect details can no longer open the effect's sheet from the panel. A changed user role takes effect right away.
+
+### Changed
+- **Performance**: The panel does less work, and none at all for users who may not see it.
+
 ## [14.11.0] - 2026-12-18
 ### Added
 - **Immune conditions** (D&D 5e): A condition applied to a creature that is immune to it no longer disappears from the panel. It is shown greyed out with a blue shield and a **Suppressed: Immune** tag, so you can see it was applied but has no effect.

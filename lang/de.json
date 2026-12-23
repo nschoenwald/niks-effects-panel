@@ -42,7 +42,9 @@
         "SettingViewDetailsPermissionHint": "Die Mindestrolle, um die Details der Effekte im Panel zu sehen, etwa Dauer und Beschreibung. Mit „Niemand“ werden nie Details angezeigt.",
 
         "ItemEffectProtected": "Dieser Effekt stammt von einem Gegenstand und kann nicht gelöscht werden. Er wurde stattdessen umgeschaltet.",
-        "StatusEffectProtected": "Zustände und Konzentration können nicht deaktiviert werden. Der Effekt wurde stattdessen gelöscht.",
+
+        "KeybindingFocus": "Effekt-Panel fokussieren",
+        "KeybindingFocusHint": "Setzt den Tastaturfokus auf den ersten Effekt im Panel. Von dort erreicht Tab die weiteren Effekte, Eingabe oder Leertaste öffnet die Details und Escape schließt sie.",
 
         "FromParent": "Von {parent}",
         "FromParentItem": "Vom Gegenstand",
@@ -60,6 +62,7 @@
 
         "EffectActions": "Effekt ändern",
         "EffectActionsContent": "Was soll mit {effect} passieren?",
+        "ConfirmDeleteContent": "{effect} kann nicht deaktiviert, sondern nur gelöscht werden. Löschen?",
         "Delete": "Löschen",
         "Enable": "Aktivieren",
         "Disable": "Deaktivieren",

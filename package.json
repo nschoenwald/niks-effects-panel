@@ -1,0 +1,21 @@
+{
+    "name": "niks-effects-panel",
+    "description": "Lint and test setup. Not part of the released module.",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "test": "node --test \"tests/*.test.js\""
+    },
+    "author": "nikolai.sw",
+    "license": "MIT",
+    "engines": {
+        "node": ">=22.0.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.0.0",
+        "eslint": "^9.0.0",
+        "globals": "^15.0.0"
+    }
+}

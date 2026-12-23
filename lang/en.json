@@ -42,7 +42,9 @@
         "SettingViewDetailsPermissionHint": "This defines the minimum permission level to see the details of the effects in the panel such as the duration and description. Setting this to None will never show any details.",
 
         "ItemEffectProtected": "This effect originates from an item and cannot be deleted. It has been toggled instead.",
-        "StatusEffectProtected": "Conditions and concentration can't be disabled. The effect has been deleted instead.",
+
+        "KeybindingFocus": "Focus Effects Panel",
+        "KeybindingFocusHint": "Moves the keyboard focus to the first effect in the panel. From there, Tab reaches the other effects, Enter or Space opens the details and Escape closes them.",
 
         "FromParent": "From {parent}",
         "FromParentItem": "From Parent Item",
@@ -60,6 +62,7 @@
 
         "EffectActions": "Change Effect",
         "EffectActionsContent": "What should happen to {effect}?",
+        "ConfirmDeleteContent": "{effect} can't be disabled, only deleted. Delete it?",
         "Delete": "Delete",
         "Enable": "Enable",
         "Disable": "Disable",

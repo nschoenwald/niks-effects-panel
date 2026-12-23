@@ -20,13 +20,14 @@ A floating panel next to the sidebar that shows the active effects of the select
   - <kbd>Shift</kbd> + right-click to delete it right away.
   - <kbd>Shift</kbd> + double-click to open the effect's sheet.
   - Effects that come from an item are never deleted. They are disabled instead, and the dialog only offers to disable them.
-  - Conditions and concentration are never disabled. They are deleted instead, and the dialog only offers to delete them.
+  - Conditions and concentration can't be disabled, only deleted. A double-click asks before it deletes them, and the dialog only offers to delete them.
 - **Temporary and passive effects**: Temporary effects have square icons, passive effects round ones. A line between them keeps the two groups apart.
 - **Disabled and expired effects**: Shown greyed out with a striped overlay at the bottom of the panel. Expired effects also get an orange clock and an **Expired** tag in their details. Both can be hidden in the settings.
 - **Conditions a creature is immune to** (D&D 5e): The system keeps such a condition on the creature but switches it off. The panel shows it with the disabled effects, with a blue shield and a **Suppressed: Immune** tag, also when disabled effects are hidden.
 - **Duration badges**: A small clock or infinity sign on each icon shows at a glance whether an effect runs out.
 - **Stays next to the sidebar**: The panel follows the sidebar when it opens or closes, the camera dock and the UI scale. Drag it up or down to move it. Each player's position is remembered. If there are more effects than fit on the screen, the panel continues in another column to the left.
-- **Keyboard**: Reach effect icons with <kbd>Tab</kbd> and press <kbd>Enter</kbd> or <kbd>Space</kbd> to open their details.
+- **Unidentified items** (D&D 5e): Players see neither the effects nor the real description of an item that isn't identified yet.
+- **Keyboard**: Assign a key to **Focus Effects Panel** in Foundry's **Configure Controls** to jump to the first effect. From there, <kbd>Tab</kbd> reaches the other effects, <kbd>Enter</kbd> or <kbd>Space</kbd> opens the details and <kbd>Escape</kbd> closes them.
 
 ---
 
@@ -37,7 +38,7 @@ A floating panel next to the sidebar that shows the active effects of the select
   - Whether to show disabled and expired effects, duration badges and the line between temporary and passive effects.
   - Which passive effects to show: **Never**, **If Always Visible** (respects the effect's "Show Icon?" setting) or **Always**.
   - What double-click, right-click and <kbd>Shift</kbd> + right-click do: open the dialog, delete or disable.
-- **For GMs**: The minimum role needed to see the panel, to see effect details and to use right-click and double-click actions. Set any of them to **None** to turn the feature off for everyone.
+- **For GMs**: The minimum role needed to see the panel, to see effect details (including the effect's sheet) and to use right-click and double-click actions. Set any of them to **None** to turn the feature off for everyone.
 
 ---
 
@@ -45,7 +46,7 @@ A floating panel next to the sidebar that shows the active effects of the select
 
 - **Game systems**: Works with any system that uses Foundry's active effects.
 - **Disabled game canvas**: Players who turned off the game canvas still get the panel, showing their own character.
-- **[Aura Effects](https://foundryvtt.com/packages/auraeffects)**: A token with an aura shows the aura once, not once more for the copy it applies to itself. Tokens inside someone else's aura show it once, even if they received it more than once.
+- **[Aura Effects](https://foundryvtt.com/packages/auraeffects)**: A token with an aura never shows the copy it applies to itself. The aura itself is a passive effect, so whether it is shown depends on the **Show Passive Effects** setting. Tokens inside someone else's aura show it once, even if they received it more than once.
 - **Shadow of the Demon Lord**: Special durations such as "End of the Round" or "Next Attack Roll" are shown as the effect's duration.
 
 ---
